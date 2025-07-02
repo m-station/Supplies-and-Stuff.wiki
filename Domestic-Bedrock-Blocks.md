@@ -1,8 +1,8 @@
 ![](https://github.com/m-station/Supplies-and-Stuff/blob/main/screenshots/2025-07-01_19.24.47.png)
 
-Domestic Bedrock Blocks is slightly pale compared to Bedrock.
+Domestic Bedrock Blocks are slightly pale compared to Bedrock.
 
-Domestic Bedrock Block can craft with 9x Bedrock Shard:
+Domestic Bedrock Blocks can be crafted with 9x Bedrock Shard:
 
 ![2025-07-02_21 56 59](https://github.com/user-attachments/assets/4a62b395-f4aa-4388-b984-d5c62a1dc968)
 
