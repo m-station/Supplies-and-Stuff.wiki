@@ -17,6 +17,9 @@ The second plant. Coneflower. Coneflower has an exotic appearance and a rarity s
 
 ![2025-07-03_02 31 04](https://github.com/user-attachments/assets/5d49b19e-3f7c-4e5d-a7f1-68bd3c67e0f2)
 
+And the last plant. Stone Grass. It only grows on stones and gravels and it's slightly small and thin compared to normal grass. Since the Stony Shore was an empty biome, Stone Grass also made it look full and foilage:
+
+![2025-07-03_02 37 32](https://github.com/user-attachments/assets/34ec142e-960b-4392-96e3-1efa08423fd3)
 
 
 
