@@ -4,7 +4,7 @@ Stony Shores are empty and some kind of boring in Minecraft. But don't worry, we
 
 İt's more foilage, more detailed, obviously better and close to stony shore in real life.
 ________________________________________
-New plant. Sea Kale. It grows on stones and gravels
+The first plant: Sea Kale. It grows on stones and gravels
 
 ![2025-07-02_22 03 26](https://github.com/user-attachments/assets/c3a2790d-9d3d-43ea-800f-b9e539b5d6e1)
 
@@ -13,11 +13,11 @@ When we break it, it drops 4 sea kales that are eatable and it fills 2.5 hunger 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-18 (1)](https://github.com/user-attachments/assets/45a49a98-bc13-43e0-a71d-545b28614344)
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-39 (1)](https://github.com/user-attachments/assets/77d197bd-face-44ff-82b6-acd2b70cf30e)
 
-The second plant. Coneflower. Coneflower has an exotic appearance and a rarity since it only grows on Stony Shore biome:
+The second new plant. Coneflower. Coneflower has an exotic appearance and a rarity since it only grows on Stony Shore biome:
 
 ![2025-07-03_02 31 04](https://github.com/user-attachments/assets/5d49b19e-3f7c-4e5d-a7f1-68bd3c67e0f2)
 
-And the last plant. Stone Grass. It only grows on stones and gravels and it's slightly small and thin compared to normal grass. Since the Stony Shore was an empty biome, Stone Grass also made it look full and foilage:
+And the last new plant. Stone Grass. It only grows on stones and gravels and it's slightly small and thin compared to normal grass. Since the Stony Shore was an empty biome, Stone Grass also made it look full and foilage:
 
 ![2025-07-03_02 37 32](https://github.com/user-attachments/assets/34ec142e-960b-4392-96e3-1efa08423fd3)
 
