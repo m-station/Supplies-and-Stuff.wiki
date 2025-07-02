@@ -1,5 +1,0 @@
-**Welcome to the Supplies & Stuff wiki.**
-
-* The Supplies & Stuff Mod adds meaning to some unused features in the game. It fills empty biomes and adds new variants to some blocks.
-
-* Supplies & Stuff will also act as a bridge between the upcoming M-Station Mods. More content and connections between mods will be strengthened with the upcoming updates.
