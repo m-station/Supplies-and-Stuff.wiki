@@ -6,3 +6,8 @@ It explodes and spreads debris around when you give it a projectile hit:
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-20-30](https://github.com/user-attachments/assets/205ce395-11eb-459d-b9c7-b011e91ab06e)
 
+If you right-click on the Barrel of Gunpowder, you'll have 8 gunpowder and it'll turn into empty barrel. So, there are two types of barrels:
+
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-13-21](https://github.com/user-attachments/assets/a9371220-9042-43fd-88ab-d37db7af81da)
+
+![2025-07-02_22 17 19](https://github.com/user-attachments/assets/099e85b2-84f8-4ac9-babe-f2d0a57e0eb1)
