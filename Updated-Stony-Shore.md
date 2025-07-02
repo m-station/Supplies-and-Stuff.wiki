@@ -8,13 +8,12 @@ New plant. Sea Kale. It grows on stones and gravels
 
 ![2025-07-02_22 03 26](https://github.com/user-attachments/assets/c3a2790d-9d3d-43ea-800f-b9e539b5d6e1)
 
-When we break it, it drops 4 sea kales that are eatable:
+When we break it, it drops 4 sea kales that are eatable and it fills 2.5 hunger slot per eating:
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-18 (1)](https://github.com/user-attachments/assets/45a49a98-bc13-43e0-a71d-545b28614344)
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-39 (1)](https://github.com/user-attachments/assets/77d197bd-face-44ff-82b6-acd2b70cf30e)
 
-It fills 2.5 hunger slot per eating:
 
-![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-39](https://github.com/user-attachments/assets/c040b6dd-8477-46e5-b61a-b44c37078b77)
 
 
 
