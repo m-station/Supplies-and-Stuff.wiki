@@ -5,7 +5,6 @@ Barrel of Gunpowder is a strong explosive that doesn't spoil land. It can be fou
 It explodes and spreads debris around when you give it a projectile hit or activate it with redstone:
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-20-30](https://github.com/user-attachments/assets/205ce395-11eb-459d-b9c7-b011e91ab06e)
-
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-31-07](https://github.com/user-attachments/assets/701bf4de-db4f-49b8-9092-11235f8772fb)
 
 If you right-click on the Barrel of Gunpowder, you'll have 8x gunpowder and it'll turn into empty barrel. So, there are two types of barrels:
