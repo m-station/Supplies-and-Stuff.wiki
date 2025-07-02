@@ -7,3 +7,7 @@ Obsidian Bricks can be crafted with Stonecutter with Obsidian:
 Obsidian Bricks and their other variants can't be destroyed by exploding them:
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-37-55](https://github.com/user-attachments/assets/f49b4053-f7aa-4b2e-8914-ac95d402a551)
+
+Even though Obsidian Bricks can't be destroyed by exploding them, they can be pushed by pistons:
+
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 23-25-38](https://github.com/user-attachments/assets/abacd640-1d00-4866-9ba1-131631a1ad82)
