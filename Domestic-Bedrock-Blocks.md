@@ -4,9 +4,10 @@ Domestic Bedrock Blocks is slightly pale compared to Bedrock.
 
 Domestic Bedrock Block can craft with 9x Bedrock Shard:
 
-![2025-07-02_21 56 59](https://github.com/user-attachments/assets/73622313-1c93-4c54-aeda-3275b61b5fdc)
+![2025-07-02_21 56 59](https://github.com/user-attachments/assets/4a62b395-f4aa-4388-b984-d5c62a1dc968)
 
 It's possible to craft other variants of Domestic Bedrock Blocks from the Stonecutter:
 
-![2025-07-02_21 58 39](https://github.com/user-attachments/assets/2b59eaea-48e7-4555-8b2d-e1aa7213ece3)
+![2025-07-02_21 58 39](https://github.com/user-attachments/assets/a7f9933f-a5a9-400a-8c3f-0694d03a1954)
+
 
