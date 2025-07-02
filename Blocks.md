@@ -1,3 +1,4 @@
-1. Domestic Bedrock blocks
+**1. Domestic Bedrock blocks**
 
-![](https://imgur.com/a/EDA6H7e)
+Domestic Bedrock blocks are made from Bedrock Shard. They appear slightly pale compared to original Bedrock.
+
