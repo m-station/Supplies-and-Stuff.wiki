@@ -3,7 +3,7 @@ Stony Shores are empty and some kind of boring in Minecraft. But don't worry, we
 ![2025-07-01_19 30 31](https://github.com/user-attachments/assets/3f569671-59f2-47d8-8161-a21fdaba350b)
 
 İt's more foilage, more detailed, obviously better and close to stony shore in real life.
- 
+---------------------------------------- 
 New plant. Sea Kale. It grows on stones and gravels
 
 ![2025-07-02_22 03 26](https://github.com/user-attachments/assets/c3a2790d-9d3d-43ea-800f-b9e539b5d6e1)
