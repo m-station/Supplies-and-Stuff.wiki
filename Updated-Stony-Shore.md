@@ -13,6 +13,9 @@ When we break it, it drops 4 sea kales that are eatable and it fills 2.5 hunger 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-18 (1)](https://github.com/user-attachments/assets/45a49a98-bc13-43e0-a71d-545b28614344)
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-39 (1)](https://github.com/user-attachments/assets/77d197bd-face-44ff-82b6-acd2b70cf30e)
 
+The second plant. Coneflower. Coneflower has an exotic appearance and a rarity since it only grows on Stony Shore biome:
+
+![2025-07-03_02 31 04](https://github.com/user-attachments/assets/5d49b19e-3f7c-4e5d-a7f1-68bd3c67e0f2)
 
 
 
