@@ -10,4 +10,9 @@ It's possible to craft other variants of Domestic Bedrock Blocks from the Stonec
 
 ![2025-07-02_21 58 39](https://github.com/user-attachments/assets/a7f9933f-a5a9-400a-8c3f-0694d03a1954)
 
+Domestic Bedrock Blocks and their other variants can't be destroyed by exploding them:
+
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-41-49 (1)](https://github.com/user-attachments/assets/f3b3b2f5-0c87-4f8c-843f-207a5b20a343)
+
+
 
