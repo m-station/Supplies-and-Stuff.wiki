@@ -3,6 +3,7 @@
 Domestic Bedrock Blocks is slightly pale compared to Bedrock.
 
 Domestic Bedrock Block can craft with 9x Bedrock Shard
+
 ![2025-07-02_21 56 59](https://github.com/user-attachments/assets/73622313-1c93-4c54-aeda-3275b61b5fdc)
 
 
