@@ -30,4 +30,8 @@ And a new block variant. Mossy Stone:
 ![2025-07-02_22 25 32](https://github.com/user-attachments/assets/9cd25d97-3c95-408e-91bc-e93eede09172)
 ![2025-07-02_22 25 51](https://github.com/user-attachments/assets/77cddc5f-4d7b-4537-b5d1-77eb8340a25d)
 
+When you mine the Mossy Stone with a pickaxe, it drops aa Mossy Cobblestone:
+
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 15-01-02](https://github.com/user-attachments/assets/c272fb60-9ae1-432d-9dbf-da191f43c8e1)
+
 
