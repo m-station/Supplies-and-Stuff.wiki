@@ -13,5 +13,3 @@
 * [Obsidian Bricks](https://github.com/m-station/Supplies-and-Stuff/wiki/Obsidian-Bricks)
 * [Smooth Stone Bricks](https://github.com/m-station/Supplies-and-Stuff/wiki/Smooth-Stone-Bricks)
 * [Updated Stony Shore](https://github.com/m-station/Supplies-and-Stuff/wiki/Updated-Stony-Shore)
-
-*[Pillager Camp](https://github.com/m-station/Supplies-and-Stuff/wiki/Pillager-Camp)
