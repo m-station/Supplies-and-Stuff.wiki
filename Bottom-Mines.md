@@ -4,4 +4,5 @@ Bottom Mines are ordinary, not rare mines that locate on the bottom (Bedrock Sta
 
 There's also a tip which shows how to multiply the [Bedrock Shards](https://github.com/m-station/Supplies-and-Stuff/wiki/Bedrock-Shards):
 
-![2025-07-03_16 07 35](https://github.com/user-attachments/assets/37df21be-9387-4225-b4cf-93e8b91333b0)
+![2025-07-03_16 09 37](https://github.com/user-attachments/assets/2959f780-a4b3-42ae-bf85-c2f26fc9f732)
+
