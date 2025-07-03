@@ -2,7 +2,7 @@
 
 Domestic Bedrock Blocks are slightly pale compared to Bedrock.
 
-Domestic Bedrock Blocks can be crafted with 9x Bedrock Shard:
+Domestic Bedrock Blocks can be crafted with 9x Bedrock Shard[[2]](https://github.com/m-station/Supplies-and-Stuff/wiki/Bedrock-Shards):
 
 ![2025-07-02_21 56 59](https://github.com/user-attachments/assets/4a62b395-f4aa-4388-b984-d5c62a1dc968)
 
