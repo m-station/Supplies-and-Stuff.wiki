@@ -25,7 +25,9 @@ And the last new plant. Stone Grass. It only grows on stones and gravels and it'
 
 ![2025-07-03_02 37 32](https://github.com/user-attachments/assets/34ec142e-960b-4392-96e3-1efa08423fd3)
 
+And a new block variant. Mossy Stone:
 
-
+![2025-07-02_22 25 32](https://github.com/user-attachments/assets/9cd25d97-3c95-408e-91bc-e93eede09172)
+![2025-07-02_22 25 51](https://github.com/user-attachments/assets/77cddc5f-4d7b-4537-b5d1-77eb8340a25d)
 
 
