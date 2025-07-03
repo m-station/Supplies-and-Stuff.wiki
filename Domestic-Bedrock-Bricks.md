@@ -8,7 +8,7 @@ Domestic Bedrock Bricks and their other variants can't be destroyed by exploding
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-43-49 (1)](https://github.com/user-attachments/assets/1c4676a0-a3cf-40f3-a1e6-a1d625d5b6f4)
 
-Even though Domestic Bedrock Blocks can't be destroyed by exploding them, they can be pushed by pistons:
+Even though Domestic Bedrock Bricks can't be destroyed by exploding them, they can be pushed by pistons:
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 23-25-04 (1)](https://github.com/user-attachments/assets/2d7de482-42ce-4e77-8b47-33e39326c49e)
 
