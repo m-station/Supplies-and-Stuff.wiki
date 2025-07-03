@@ -15,7 +15,7 @@ When we break it, it drops 4 sea kales that are eatable and it fills 2.5 hunger 
 
 Sea Kale plant can be crafted with 4x Sea Kale:
 
-
+![2025-07-02_22 04 00](https://github.com/user-attachments/assets/2290c87e-0224-4975-a05e-aa9710e565ad)
 ________________________________________
 The second new plant. Coneflower. Coneflower has an exotic appearance and a rarity since it only grows on Stony Shore biome:
 
