@@ -1,0 +1,1 @@
+Bedrock Shards can be found in chests in Bottom Mines. They can be used for crafting a Domestic Bedrock[[1]](https://github.com/m-station/Supplies-and-Stuff/wiki/Domestic-Bedrock-Blocks).
