@@ -6,7 +6,7 @@ Domestic Bedrock Bricks and their other variants can be crafted with Stonecutter
 
 Domestic Bedrock Bricks and their other variants can't be destroyed by exploding them:
 
-![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-43-49](https://github.com/user-attachments/assets/2d2c67cb-baa5-46ae-80eb-ec66ab6c8224)
+![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-02 22-43-49 (1)](https://github.com/user-attachments/assets/1c4676a0-a3cf-40f3-a1e6-a1d625d5b6f4)
 
 Even though Domestic Bedrock Blocks can't be destroyed by exploding them, they can be pushed by pistons:
 
