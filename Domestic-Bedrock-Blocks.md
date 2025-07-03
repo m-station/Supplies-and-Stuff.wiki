@@ -6,7 +6,7 @@ Domestic Bedrock Blocks can be crafted with 9x [Bedrock Shard](https://github.co
 
 ![2025-07-02_21 56 59](https://github.com/user-attachments/assets/4a62b395-f4aa-4388-b984-d5c62a1dc968)
 
-You can find the [Bedrock Shard](https://github.com/m-station/Supplies-and-Stuff/wiki/Bedrock-Shards) from the chests in Bottom Mines. Bottom Mines aren't rare and they are on the Bedrock stage:
+You can find the [Bedrock Shard](https://github.com/m-station/Supplies-and-Stuff/wiki/Bedrock-Shards) from the chests in [Bottom Mines](https://github.com/m-station/Supplies-and-Stuff/wiki/Bottom-Mines). Bottom Mines aren't rare and they are on the Bedrock stage:
 
 ![2025-07-01_19 26 25](https://github.com/user-attachments/assets/fb00bd2d-e42a-4c0b-a97e-0732c6e9b279)
 
