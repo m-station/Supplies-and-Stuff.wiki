@@ -1,4 +1,4 @@
-Barrel of Gunpowder is a strong explosive that doesn't spoil land. It can be found in Pillager camps:
+Barrel of Gunpowder is a strong explosive that doesn't spoil land. It can be found in [Pillager Camps](https://github.com/m-station/Supplies-and-Stuff/wiki/Pillager-Camp):
 
 ![2025-07-01_19 47 23](https://github.com/user-attachments/assets/343081d4-f99f-4024-9a70-b41b2afcf2a2)
 
