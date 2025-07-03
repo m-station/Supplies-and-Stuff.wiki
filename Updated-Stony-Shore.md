@@ -12,6 +12,10 @@ When we break it, it drops 4 sea kales that are eatable and it fills 2.5 hunger 
 
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-18 (1)](https://github.com/user-attachments/assets/45a49a98-bc13-43e0-a71d-545b28614344)
 ![Minecraft_ Forge 1 20 1 - Singleplayer 2025-07-03 01-56-39 (1)](https://github.com/user-attachments/assets/77d197bd-face-44ff-82b6-acd2b70cf30e)
+
+Sea Kale plant can be crafted with 4x Sea Kale:
+
+
 ________________________________________
 The second new plant. Coneflower. Coneflower has an exotic appearance and a rarity since it only grows on Stony Shore biome:
 
